@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tulipanes Amarillos 💛</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #000;
+      min-height: 100vh;
+      overflow-x: hidden;
+      font-family: 'Cormorant Garamond', serif;
+      position: relative;
+      text-align: center;
+      color: #fff;
+    }
+
+    .main-title {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(2rem, 6vw, 3rem);
+      color: #f9e076;
+      margin: 2rem 0;
+      text-shadow: 0 0 20px rgba(255, 230, 0, 0.7);
+    }
+
+    .tulip-container {
+      display: flex;
+      justify-content: center;
+      gap: 5rem;
+      margin-top: 3rem;
+    }
+
+    .tulip {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: sway 4s ease-in-out infinite;
+    }
+
+    .stem {
+      width: 1.2vmin;
+      height: 40vmin;
+      background: linear-gradient(to bottom, #0a0, #052);
+      border-radius: 1vmin;
+    }
+
+    .leaf {
+      position: absolute;
+      bottom: 30%;
+      width: 8vmin;
+      height: 12vmin;
+      background: radial-gradient(circle, #5f5, #062);
+      border-radius: 50% 50% 0 50%;
+      transform: rotate(35deg);
+    }
+
+    .leaf.right {
+      right: -5vmin;
+      transform: rotate(-35deg);
+    }
+
+    .flower {
+      position: absolute;
+      bottom: 38vmin;
+      width: 0;
+      height: 0;
+    }
+
+    .petal {
+      position: absolute;
+      width: 8vmin;
+      height: 14vmin;
+      background: radial-gradient(circle at 50% 20%, #ffe600, #f5c400);
+      border-radius: 50% 50% 0 0;
+      transform-origin: bottom center;
+    }
+
+    .petal.center {
+      left: -4vmin;
+      z-index: 3;
+    }
+
+    .petal.left {
+      left: -7vmin;
+      transform: rotate(-20deg);
+      z-index: 2;
+    }
+
+    .petal.right {
+      left: -1vmin;
+      transform: rotate(20deg);
+      z-index: 2;
+    }
+
+    @keyframes sway {
+      0%,100% { transform: rotate(3deg); }
+      50% { transform: rotate(-3deg); }
+    }
+
+    /* Caja de mensaje romántico */
+    .love-message-section {
+      width: 100%;
+      min-height: 60vh;
+      padding: 5rem 2rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .love-message-content {
+      max-width: 700px;
+      background: rgba(26, 26, 26, 0.6);
+      border: 1px solid rgba(255, 230, 0, 0.3);
+      border-radius: 20px;
+      padding: 3rem;
+      backdrop-filter: blur(8px);
+      animation: section-glow 2s ease-in-out infinite;
+    }
+
+    .love-message-content h2 {
+      font-family: 'Pacifico', cursive;
+      color: #f9e076;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .love-message-content p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      text-align: justify;
+    }
+
+    @keyframes section-glow {
+      0% { box-shadow: 0 0 20px rgba(255, 223, 0, 0.4); }
+      50% { box-shadow: 0 0 30px rgba(255, 223, 0, 0.7); }
+      100% { box-shadow: 0 0 20px rgba(255, 223, 0, 0.4); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="main-title">No importa la distancia, nunca serás espectadora 💛</h1>
+
+  <div class="tulip-container">
+    <div class="tulip">
+      <div class="flower">
+        <div class="petal left"></div>
+        <div class="petal center"></div>
+        <div class="petal right"></div>
+      </div>
+      <div class="stem"></div>
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+
+    <div class="tulip">
+      <div class="flower">
+        <div class="petal left"></div>
+        <div class="petal center"></div>
+        <div class="petal right"></div>
+      </div>
+      <div class="stem"></div>
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+
+    <div class="tulip">
+      <div class="flower">
+        <div class="petal left"></div>
+        <div class="petal center"></div>
+        <div class="petal right"></div>
+      </div>
+      <div class="stem"></div>
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+  </div>
+
+  <section class="love-message-section">
+    <div class="love-message-content">
+      <h2>Mis Tulipanes Amarillos 🌷💛</h2>
+      <p>Dicen que los tulipanes amarillos representan la alegría y la esperanza, y no puedo evitar pensar en ti cuando los veo. Tú eres esa chispa que ilumina mis días, incluso en la distancia.</p>
+      <p>Cada pétalo de estos tulipanes guarda un recuerdo, una sonrisa y un instante que compartimos. Aunque estemos lejos, mi cariño crece como estas flores: fuerte, vibrante y lleno de vida.</p>
+      <p>Quiero que recuerdes siempre que, sin importar la distancia, nunca serás espectadora de mi mundo: eres y seguirás siendo la protagonista más especial de mi historia.</p>
+    </div>
+  </section>
+
+<!-- Música de fondo (Google Drive) -->
+<audio autoplay loop controls>
+  <source src="https://drive.google.com/uc?export=download&id=1gFhB4YZ8x8BnkrRNpQ0r-iMsb6esjgqQ" type="audio/mpeg">
+  Tu navegador no soporta el audio.
+</audio>
+
+</body>
+</html>
